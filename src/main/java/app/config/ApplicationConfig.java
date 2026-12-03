@@ -39,7 +39,7 @@ public class ApplicationConfig {
                             "https://library.svilling.dk"
                     );
                 })
-        );
+        );//1ehidwifhs
         config.bundledPlugins.enableHttpAllowedMethodsOnRoutes();
     }
 
